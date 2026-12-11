@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T101",
+    "title": "Login failure",
+    "description": "User cannot log in with valid credentials.",
+    "resolution": "Password was reset and account access restored.",
+    "status": "resolved"
+  },
+  {
+    "id": "T102",
+    "title": "Payment failure",
+    "description": "Customer payment failed during checkout.",
+    "resolution": "Payment gateway configuration was corrected.",
+    "status": "resolved"
+  },
+  {
+    "id": "T103",
+    "title": "Database connection error",
+    "description": "Application cannot connect to the database.",
+    "resolution": "Database connection settings were corrected.",
+    "status": "resolved"
+  },
+  {
+    "id": "T104",
+    "title": "Slow application",
+    "description": "Application takes too long to load pages.",
+    "resolution": "Database queries were optimized.",
+    "status": "resolved"
+  },
+  {
+    "id": "T105",
+    "title": "Password reset issue",
+    "description": "User is not receiving password reset emails.",
+    "resolution": "Email service configuration was fixed.",
+    "status": "resolved"
+  },
+  {
+    "id": "T106",
+    "title": "API timeout",
+    "description": "API requests are timing out frequently.",
+    "resolution": "API timeout settings and server performance were improved.",
+    "status": "resolved"
+  },
+  {
+    "id": "T107",
+    "title": "File upload failure",
+    "description": "Users cannot upload documents to the application.",
+    "resolution": "File size validation and upload permissions were corrected.",
+    "status": "resolved"
+  },
+  {
+    "id": "T108",
+    "title": "Account locked",
+    "description": "User account is locked after multiple login attempts.",
+    "resolution": "Account was unlocked and login restrictions were reviewed.",
+    "status": "resolved"
+  },
+  {
+    "id": "T109",
+    "title": "Email notification issue",
+    "description": "Users are not receiving application notifications.",
+    "resolution": "Notification service configuration was repaired.",
+    "status": "resolved"
+  },
+  {
+    "id": "T110",
+    "title": "Dashboard loading error",
+    "description": "Dashboard data is not loading correctly.",
+    "resolution": "Backend API response handling was corrected.",
+    "status": "resolved"
+  }
+]

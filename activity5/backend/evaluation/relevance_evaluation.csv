@@ -1,0 +1,11 @@
+Query,Expected_Ticket,Retrieved_Top_Ticket,Relevant
+Login problem,T101,T101,Yes
+Payment failure,T102,T102,Yes
+Database connection,T103,T103,Yes
+Slow website,T104,T104,Yes
+Password reset email,T105,T105,Yes
+API timeout,T106,T106,Yes
+Document upload,T107,T107,Yes
+Locked account,T108,T108,Yes
+Email notifications,T109,T109,Yes
+Dashboard loading,T110,T110,Yes

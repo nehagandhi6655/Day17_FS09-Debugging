@@ -1,0 +1,202 @@
+[
+    {
+        "query": "I cannot log in to my account",
+        "suggestions": [
+            {
+                "ticket_id": "T101",
+                "description": "Login failure. User cannot log in with valid credentials.. Password was reset and account access restored.",
+                "similarity_score": 0.629
+            },
+            {
+                "ticket_id": "T108",
+                "description": "Account locked. User account is locked after multiple login attempts.. Account was unlocked and login restrictions were reviewed.",
+                "similarity_score": 0.5803
+            },
+            {
+                "ticket_id": "T105",
+                "description": "Password reset issue. User is not receiving password reset emails.. Email service configuration was fixed.",
+                "similarity_score": 0.5665
+            }
+        ]
+    },
+    {
+        "query": "My payment is failing during checkout",
+        "suggestions": [
+            {
+                "ticket_id": "T102",
+                "description": "Payment failure. Customer payment failed during checkout.. Payment gateway configuration was corrected.",
+                "similarity_score": 0.6489
+            },
+            {
+                "ticket_id": "T101",
+                "description": "Login failure. User cannot log in with valid credentials.. Password was reset and account access restored.",
+                "similarity_score": 0.5317
+            },
+            {
+                "ticket_id": "T107",
+                "description": "File upload failure. Users cannot upload documents to the application.. File size validation and upload permissions were corrected.",
+                "similarity_score": 0.5294
+            }
+        ]
+    },
+    {
+        "query": "The application cannot connect to database",
+        "suggestions": [
+            {
+                "ticket_id": "T103",
+                "description": "Database connection error. Application cannot connect to the database.. Database connection settings were corrected.",
+                "similarity_score": 0.6867
+            },
+            {
+                "ticket_id": "T104",
+                "description": "Slow application. Application takes too long to load pages.. Database queries were optimized.",
+                "similarity_score": 0.599
+            },
+            {
+                "ticket_id": "T109",
+                "description": "Email notification issue. Users are not receiving application notifications.. Notification service configuration was repaired.",
+                "similarity_score": 0.5693
+            }
+        ]
+    },
+    {
+        "query": "The website is loading very slowly",
+        "suggestions": [
+            {
+                "ticket_id": "T104",
+                "description": "Slow application. Application takes too long to load pages.. Database queries were optimized.",
+                "similarity_score": 0.6418
+            },
+            {
+                "ticket_id": "T106",
+                "description": "API timeout. API requests are timing out frequently.. API timeout settings and server performance were improved.",
+                "similarity_score": 0.5623
+            },
+            {
+                "ticket_id": "T110",
+                "description": "Dashboard loading error. Dashboard data is not loading correctly.. Backend API response handling was corrected.",
+                "similarity_score": 0.5616
+            }
+        ]
+    },
+    {
+        "query": "I am not receiving password reset emails",
+        "suggestions": [
+            {
+                "ticket_id": "T105",
+                "description": "Password reset issue. User is not receiving password reset emails.. Email service configuration was fixed.",
+                "similarity_score": 0.7018
+            },
+            {
+                "ticket_id": "T101",
+                "description": "Login failure. User cannot log in with valid credentials.. Password was reset and account access restored.",
+                "similarity_score": 0.5997
+            },
+            {
+                "ticket_id": "T109",
+                "description": "Email notification issue. Users are not receiving application notifications.. Notification service configuration was repaired.",
+                "similarity_score": 0.5857
+            }
+        ]
+    },
+    {
+        "query": "API requests are timing out",
+        "suggestions": [
+            {
+                "ticket_id": "T106",
+                "description": "API timeout. API requests are timing out frequently.. API timeout settings and server performance were improved.",
+                "similarity_score": 0.7265
+            },
+            {
+                "ticket_id": "T104",
+                "description": "Slow application. Application takes too long to load pages.. Database queries were optimized.",
+                "similarity_score": 0.5883
+            },
+            {
+                "ticket_id": "T110",
+                "description": "Dashboard loading error. Dashboard data is not loading correctly.. Backend API response handling was corrected.",
+                "similarity_score": 0.5723
+            }
+        ]
+    },
+    {
+        "query": "I cannot upload documents",
+        "suggestions": [
+            {
+                "ticket_id": "T107",
+                "description": "File upload failure. Users cannot upload documents to the application.. File size validation and upload permissions were corrected.",
+                "similarity_score": 0.6537
+            },
+            {
+                "ticket_id": "T104",
+                "description": "Slow application. Application takes too long to load pages.. Database queries were optimized.",
+                "similarity_score": 0.5552
+            },
+            {
+                "ticket_id": "T110",
+                "description": "Dashboard loading error. Dashboard data is not loading correctly.. Backend API response handling was corrected.",
+                "similarity_score": 0.5463
+            }
+        ]
+    },
+    {
+        "query": "My account is locked",
+        "suggestions": [
+            {
+                "ticket_id": "T108",
+                "description": "Account locked. User account is locked after multiple login attempts.. Account was unlocked and login restrictions were reviewed.",
+                "similarity_score": 0.6518
+            },
+            {
+                "ticket_id": "T101",
+                "description": "Login failure. User cannot log in with valid credentials.. Password was reset and account access restored.",
+                "similarity_score": 0.6046
+            },
+            {
+                "ticket_id": "T105",
+                "description": "Password reset issue. User is not receiving password reset emails.. Email service configuration was fixed.",
+                "similarity_score": 0.547
+            }
+        ]
+    },
+    {
+        "query": "I am not receiving email notifications",
+        "suggestions": [
+            {
+                "ticket_id": "T109",
+                "description": "Email notification issue. Users are not receiving application notifications.. Notification service configuration was repaired.",
+                "similarity_score": 0.6717
+            },
+            {
+                "ticket_id": "T105",
+                "description": "Password reset issue. User is not receiving password reset emails.. Email service configuration was fixed.",
+                "similarity_score": 0.597
+            },
+            {
+                "ticket_id": "T101",
+                "description": "Login failure. User cannot log in with valid credentials.. Password was reset and account access restored.",
+                "similarity_score": 0.5731
+            }
+        ]
+    },
+    {
+        "query": "Dashboard data is not loading",
+        "suggestions": [
+            {
+                "ticket_id": "T110",
+                "description": "Dashboard loading error. Dashboard data is not loading correctly.. Backend API response handling was corrected.",
+                "similarity_score": 0.7063
+            },
+            {
+                "ticket_id": "T104",
+                "description": "Slow application. Application takes too long to load pages.. Database queries were optimized.",
+                "similarity_score": 0.5794
+            },
+            {
+                "ticket_id": "T103",
+                "description": "Database connection error. Application cannot connect to the database.. Database connection settings were corrected.",
+                "similarity_score": 0.5583
+            }
+        ]
+    }
+]
