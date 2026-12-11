@@ -12,3 +12,5 @@ dist/
 chroma_db/
 .pytest_cache/
 .vite/
+
+*.db
